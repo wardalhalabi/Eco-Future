@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFuture | Sustainability Awareness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <style>
+        .logo-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .earth-gradient {
+            background: linear-gradient(135deg, #00b4db, #0083b0);
+        }
+        .sdg-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Animated Header with Logo -->
+    <header class="earth-gradient text-white py-6 shadow-lg">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center mb-4 md:mb-0">
+                <div class="logo-animation mr-4">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" fill="#4ade80"></circle>
+                        <path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="#fff"></path>
+                        <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                        <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" stroke="#fff"></path>
+                    </svg>
+                </div>
+                <h1 class="text-3xl font-bold">EcoFuture</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#about" class="hover:text-green-200 transition">About</a></li>
+                    <li><a href="#sdgs" class="hover:text-green-200 transition">SDGs</a></li>
+                    <li><a href="#eco-engineering" class="hover:text-green-200 transition">Eco Engineering</a></li>
+                    <li><a href="#contact" class="hover:text-green-200 transition">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-r from-green-50 to-blue-50">
+        <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Building a Sustainable Future Together</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Join me in raising awareness about environmental sustainability and the United Nations Sustainable Development Goals.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#sdgs" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition">Explore SDGs</a>
+                <a href="#eco-engineering" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">Learn About Eco Engineering</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">About My Vision</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="http://static.photos/nature/640x360/42" alt="Nature" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Why Sustainability Matters</h3>
+                    <p class="text-gray-600 mb-4">
+                        Our planet faces unprecedented environmental challenges. Climate change, pollution, and resource depletion threaten ecosystems and human well-being. Sustainable development offers solutions that meet present needs without compromising future generations.
+                    </p>
+                    <p class="text-gray-600">
+                        Through education and action, we can create a world where economic growth, social inclusion, and environmental protection work together in harmony.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SDGs Section -->
+    <section id="sdgs" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Sustainable Development Goals</h2>
+                <div class="w-24 h-1 bg-blue-500 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">
+                    The 17 SDGs adopted by all UN Member States in 2015 provide a shared blueprint for peace and prosperity for people and the planet.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- SDG 13: Climate Action -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden sdg-card" data-aos="zoom-in">
+                    <img src="http://static.photos/environment/640x360/13" alt="Carbon Footprint" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Goal 13: Climate Action</h3>
+                        <p class="text-gray-600">
+                            Take urgent action to combat climate change and its impacts through education, innovation, and adherence to commitments.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- SDG 7: Affordable Clean Energy -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden sdg-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/industry/640x360/7" alt="Clean Energy" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Goal 7: Clean Energy</h3>
+                        <p class="text-gray-600">
+                            Ensure access to affordable, reliable, sustainable and modern energy for all through renewable sources.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- SDG 15: Life on Land -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden sdg-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/nature/640x360/15" alt="Life on Land" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Goal 15: Life on Land</h3>
+                        <p class="text-gray-600">
+                            Protect, restore and promote sustainable use of terrestrial ecosystems, sustainably manage forests, combat desertification.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a href="https://sdgs.un.org/goals" target="_blank" class="inline-flex items-center text-blue-600 hover:text-blue-800">
+                    Explore All 17 SDGs
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Engineering Section -->
+    <section id="eco-engineering" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Eco Engineering</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">What is Eco Engineering?</h3>
+                    <p class="text-gray-600 mb-4">
+                        Eco engineering, or ecological engineering, combines engineering principles with ecological knowledge to design sustainable systems that integrate human society with its natural environment.
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        Eco engineers develop solutions like renewable energy systems, sustainable water management, green infrastructure, and waste-to-resource technologies.
+                    </p>
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h4 class="text-lg font-medium text-gray-800 mb-2">About me, Ward Al Halabi</h4>
+                        <p class="text-gray-600">
+                            "I'm a Grade 11 student passionate about becoming an eco engineer. I believe this field holds the key to solving many environmental challenges through innovative, sustainable solutions."
+                        </p>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-inner">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">How Eco Engineering Helps Our World</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i data-feather="zap" class="text-green-600"></i>
+                                </div>
+                                <span class="text-gray-600">Develops renewable energy systems to reduce fossil fuel dependence</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i data-feather="droplet" class="text-green-600"></i>
+                                </div>
+                                <span class="text-gray-600">Creates sustainable water management solutions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i data-feather="home" class="text-green-600"></i>
+                                </div>
+                                <span class="text-gray-600">Designs green buildings and infrastructure</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i data-feather="repeat" class="text-green-600"></i>
+                                </div>
+                                <span class="text-gray-600">Innovates waste-to-resource technologies</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i data-feather="globe" class="text-green-600"></i>
+                                </div>
+                                <span class="text-gray-600">Restores damaged ecosystems</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-blue-500 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">
+                    Have questions about sustainability or eco engineering? Want to collaborate on environmental projects? Reach out to me!
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="p-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Message Me</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition w-full">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="bg-blue-600 text-white p-8">
+                        <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-feather="mail" class="mr-3 mt-1"></i>
+                                <span>ward.alhalabi@amg.sch.ae</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="map-pin" class="mr-3 mt-1"></i>
+                                <span>Dubai, UAE</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="mr-3 mt-1"></i>
+                                <span>+971 (050) 7281516</span>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-semibold mb-4">Follow Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-blue-700 hover:bg-blue-800 p-2 rounded-full transition">
+                                    <i data-feather="facebook"></i>
+                                </a>
+                                <a href="#" class="bg-blue-700 hover:bg-blue-800 p-2 rounded-full transition">
+                                    <i data-feather="twitter"></i>
+                                </a>
+                                <a href="#" class="bg-blue-700 hover:bg-blue-800 p-2 rounded-full transition">
+                                    <i data-feather="instagram"></i>
+                                </a>
+                                <a href="#" class="bg-blue-700 hover:bg-blue-800 p-2 rounded-full transition">
+                                    <i data-feather="linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">EcoFuture</h3>
+                    <p class="text-gray-400">
+                        Committed to raising awareness about sustainability and eco engineering solutions for a better tomorrow.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About</a></li>
+                        <li><a href="#sdgs" class="text-gray-400 hover:text-white transition">SDGs</a></li>
+                        <li><a href="#eco-engineering" class="text-gray-400 hover:text-white transition">Eco Engineering</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for updates on sustainability initiatives.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 text-gray-800 rounded-l-lg focus:outline-none w-full">
+                        <button class="bg-green-600 hover:bg-green-700 px-4 py-2 rounded-r-lg transition">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>&copy; 2025 EcoFuture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Animate logo on scroll
+        gsap.to(".logo-animation", {
+            scrollTrigger: {
+                trigger: "header",
+                start: "top top",
+                end: "+=100",
+                scrub: true
+            },
+            rotation: 360,
+            duration: 2
+        });
+    </script>
+</body>
+</html>
